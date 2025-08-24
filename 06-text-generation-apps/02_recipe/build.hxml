@@ -1,0 +1,6 @@
+-lib tink_core
+-cp src
+-D analyzer-optimize
+-main Main
+# --interp
+--hl bin/app.hl
